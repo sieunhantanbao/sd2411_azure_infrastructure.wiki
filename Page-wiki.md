@@ -7,7 +7,7 @@
 |[sd2411_helm_charts](https://github.com/sieunhantanbao/sd2411-helm-charts)|This contains the **helm charts** definition and helm chart packages (manifest) to deploy the apps from the [sd2411_msa](https://github.com/sieunhantanbao/sd2411_msa)|
 |[sd2411_azure_infrastructure](https://github.com/sieunhantanbao/sd2411_azure_infrastructure)|**Ops source code**. This contains the infrastructure as code (iac) to provision the Azure resources with terraform. This also handles the Continue Deployment (CD) with ArgoCD|
 ## Overview
- ![image info](./images/architecture.png)
+ ![image info](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/architecture.png)
 ## Key Features
 - Provision the Azure resources by Terraform
     - [Azure Kubernetes Service (AKS)](https://azure.microsoft.com/en-us/products/kubernetes-service)
@@ -108,13 +108,13 @@ For further details of the setup, please visit [sd2411_devops_ci](https://github
 
 ## Manage the application on the ArgoCD UI
 ### Demonstration screenshot
-- ArgoCD UI <br/> ![ArgoCD UI](./images/argocd_qa_apps.png)
-- Frontend-qa application (`kubectl port-forward service/frontend 80:3000 -n qa`) <br/> ![Frontend UI](./images/frontend-qa1.png)
-- ArgoCD UI (multiple environments) <br/> ![ArgoCD manage multiple environments](./images/argocd_qa_apps_multi_envs.png)
+- ArgoCD UI <br/> ![ArgoCD UI](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/argocd_qa_apps.png)
+- Frontend-qa application (`kubectl port-forward service/frontend 80:3000 -n qa`) <br/> ![Frontend UI](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/frontend-qa1.png)
+- ArgoCD UI (multiple environments) <br/> ![ArgoCD manage multiple environments](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/argocd_qa_apps_multi_envs.png)
 
 ## Monitoring with Prometheus and Grafana
-- Prometheus ![Prometheus](./images/prometheus.png)
-- Grafana ![Grafana](./images/grafana.png)
+- Prometheus ![Prometheus](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/prometheus.png)
+- Grafana ![Grafana](https://github.com/sieunhantanbao/sd2411_azure_infrastructure/blob/44b67bec9ddd4b3d68a81649a0e61df0769d09e7/images/grafana.png)
 
 ## Cleanup Azure resources
 ### Cleanup Azure Kubernetes Service (AKS)
